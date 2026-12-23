@@ -1,0 +1,74 @@
+.htv-hq.hq-sheet .window-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.htv-hq .hq-header {
+  display: grid;
+  grid-template-columns: 64px 1fr auto;
+  align-items: center;
+  gap: 0.75rem;
+}
+.htv-hq .hq-img { width: 64px; height: 64px; object-fit: cover; border: none; }
+.htv-hq .hq-title { display: flex; flex-direction: column; gap: 0.25rem; }
+.htv-hq .hq-name { font-size: var(--font-size-20, 1.25rem); font-weight: bold; }
+.htv-hq .hq-rating { display: flex; gap: 3px; }
+.htv-hq .hq-rating .pip {
+  width: 12px; height: 12px; border-radius: 50%;
+  border: 1px solid var(--color-text-primary, currentColor);
+}
+.htv-hq .hq-rating .pip.filled { background: var(--color-text-primary, currentColor); }
+.htv-hq .hq-gm-controls { grid-column: 1 / -1; display: flex; justify-content: flex-end; }
+.htv-hq .hq-gm-controls button { width: auto; flex: 0 0 auto; }
+.htv-hq .hq-lost-banner {
+  grid-column: 1 / -1; margin: 0; padding: 0.4rem 0.6rem;
+  background: var(--color-level-error, #8b1e1e); color: #fff; font-weight: bold;
+}
+
+.htv-hq .hq-contributors { width: 100%; }
+.htv-hq .hq-contributors td.hunter img { width: 24px; height: 24px; vertical-align: middle; border: none; }
+.htv-hq .hq-contributors td.empty { font-style: italic; opacity: 0.7; }
+.htv-hq .presence.on { color: var(--color-level-success, #2e7d32); }
+.htv-hq .mark { margin-left: 0.4rem; opacity: 0.6; font-size: 0.85em; }
+.htv-hq .mark.active { opacity: 1; font-weight: bold; text-decoration: underline; }
+.htv-hq .hq-scenes { list-style: none; padding: 0; margin: 0; }
+.htv-hq .hq-scenes li { display: flex; gap: 0.5rem; align-items: center; }
+.htv-hq .hq-scenes .missing { color: var(--color-level-warning, #b26a00); }
+.htv-hq .hq-drop-hint { font-size: 0.85em; opacity: 0.7; font-style: italic; margin: 0.25rem 0 0.75rem; }
+.htv-hq .hq-note { font-size: 0.9em; opacity: 0.85; }
+.htv-hq .hq-warning { color: var(--color-level-warning, #b26a00); font-weight: bold; }
+.htv-hq .hq-present-now { margin-top: 0.75rem; font-weight: bold; }
+.htv-hq .hq-notes prose-mirror { min-height: 300px; }
+
+.htv-hq .hq-features-head { display: flex; justify-content: space-between; align-items: center; }
+.htv-hq .hq-features-head button { flex: 0 0 auto; width: auto; }
+.htv-hq .hq-status-label { margin: 0.75rem 0 0.25rem; border-bottom: 1px solid var(--color-border, #555); }
+.htv-hq .hq-status-label.status-damaged { color: var(--color-level-warning, #b26a00); }
+.htv-hq .hq-status-label.status-destroyed { opacity: 0.6; }
+.htv-hq .hq-feature-list { list-style: none; padding: 0; margin: 0; }
+.htv-hq .hq-feature { display: grid; grid-template-columns: 32px 1fr auto; gap: 0.5rem; align-items: center; padding: 0.25rem 0; }
+.htv-hq .hq-feature img { width: 32px; height: 32px; border: none; }
+.htv-hq .hq-feature .info { display: flex; flex-direction: column; }
+.htv-hq .hq-feature .name { font-weight: bold; }
+.htv-hq .hq-feature .meta { font-size: 0.85em; opacity: 0.8; }
+.htv-hq .hq-feature .buttons { display: flex; gap: 0.25rem; flex-wrap: wrap; justify-content: flex-end; }
+.htv-hq .hq-feature .buttons button { width: auto; padding: 0 0.5rem; line-height: 1.6; }
+
+.htv-hq .hq-feature .buttons button.roll { font-weight: bold; }
+
+.htv-hq-card header { display: flex; gap: 0.5rem; align-items: center; }
+.htv-hq-card header img { width: 36px; height: 36px; border: none; }
+/* The system draws chat messages light on dark in every theme. */
+.htv-hq-card h3 { margin: 0; border: none; color: inherit; }
+.htv-hq-card .mod { font-weight: bold; margin-left: 0.25rem; }
+.htv-hq-card .hq { font-size: 0.85em; opacity: 0.8; }
+.htv-hq-card .note { font-style: italic; }
+.htv-hq-card .outcome { font-weight: bold; }
+
+.htv-hq.add-feature fieldset { margin: 0.5rem 0; }
+.htv-hq.add-feature .form-group select { flex: 1; }
+.htv-hq.feature-sheet .feature-header { display: flex; gap: 0.5rem; align-items: center; margin-bottom: 0.5rem; }
+.htv-hq.feature-sheet .feature-header img { width: 48px; height: 48px; border: none; }
+.htv-hq.feature-sheet .feature-name { font-size: 1.2em; font-weight: bold; }
+.htv-hq.feature-sheet prose-mirror { min-height: 200px; }

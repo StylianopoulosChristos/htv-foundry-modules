@@ -1,0 +1,39 @@
+<div class="htv-hq feature-body">
+  <header class="feature-header">
+    <img src="{{item.img}}" alt="" {{#if editable}}data-action="editImage" data-edit="img"{{/if}}>
+    <input class="feature-name" name="name" type="text" value="{{item.name}}" {{#unless editable}}disabled{{/unless}}>
+  </header>
+
+  <div class="form-group"><label>{{localize "HTVHQ.Feature.Kind"}}</label><span>{{kindLabel}}</span></div>
+  <div class="form-group">
+    <label>{{localize "HTVHQ.Feature.Status"}}</label>
+    {{#if isGM}}
+    <select name="system.status">{{selectOptions statusOptions selected=system.status}}</select>
+    <p class="hint">{{localize "HTVHQ.Feature.StatusHint"}}</p>
+    {{else}}<span>{{statusLabel}}</span>{{/if}}
+  </div>
+  <div class="form-group"><label>{{localize "HTVHQ.Feature.PageRef"}}</label>
+    <input type="text" name="system.pageRef" value="{{system.pageRef}}" {{#unless editable}}disabled{{/unless}}></div>
+
+  {{#if isAnathema}}
+  <div class="form-group"><label>{{localize "HTVHQ.Option.dreadPower"}}</label>
+    <input type="text" name="system.options.dreadPower" value="{{system.options.dreadPower}}" {{#unless editable}}disabled{{/unless}}></div>
+  {{/if}}
+  {{#if isEscapeHatch}}
+  <div class="form-group"><label>{{localize "HTVHQ.Option.hatchLocation"}}</label>
+    <input type="text" name="system.options.hatchLocation" value="{{system.options.hatchLocation}}" {{#unless editable}}disabled{{/unless}}></div>
+  {{/if}}
+  {{#if isCustom}}
+  <div class="form-group"><label>{{localize "HTVHQ.Option.rollBonusLabel"}}</label>
+    <input type="text" name="system.options.rollBonus.label" value="{{system.options.rollBonus.label}}" {{#unless editable}}disabled{{/unless}}></div>
+  <div class="form-group"><label>{{localize "HTVHQ.Option.rollBonusValue"}}</label>
+    {{#if isGM}}
+    <input type="number" step="1" name="system.options.rollBonus.value" value="{{system.options.rollBonus.value}}" {{#unless editable}}disabled{{/unless}}>
+    {{else}}<span>{{system.options.rollBonus.value}}</span>
+    <p class="hint">{{localize "HTVHQ.Option.rollBonusByGM"}}</p>{{/if}}</div>
+  {{/if}}
+
+  <h4>{{localize "HTVHQ.Feature.Description"}}</h4>
+  <prose-mirror name="system.description" value="{{system.description}}" data-document-uuid="{{item.uuid}}" toggled
+                {{#unless editable}}disabled{{/unless}}>{{{enrichedDescription}}}</prose-mirror>
+</div>

@@ -1,0 +1,26 @@
+<section class="tab hq-features {{tab.cssClass}}" data-group="primary" data-tab="features">
+  <div class="hq-features-head">
+    <h3>{{localize "HTVHQ.Tab.features"}}</h3>
+    {{#if editable}}{{#unless system.lost}}<button type="button" data-action="addFeature"><i class="fa-solid fa-plus"></i> {{localize "HTVHQ.AddFeature.Title"}}</button>{{/unless}}{{/if}}
+  </div>
+  {{#each featureGroups}}
+  <h4 class="hq-status-label status-{{status}}">{{label}}</h4>
+  <ul class="hq-feature-list">
+    {{#each features}}
+    <li class="hq-feature" data-feature-id="{{id}}">
+      <img src="{{img}}" alt="">
+      <div class="info">
+        <a class="name" data-action="openFeature">{{name}}</a>
+        <span class="meta">{{kindLabel}} · {{payment}}{{#if since}} · {{since}}{{/if}}</span>
+      </div>
+      <div class="buttons">
+        {{#if roll}}<button type="button" class="roll" data-action="rollFeature"><i class="fa-solid fa-dice-d10"></i> {{roll.label}}</button>{{/if}}
+        {{#each actions}}<button type="button" class="gm-op op-{{op}}" data-action="featureAction" data-op="{{op}}">{{label}}</button>{{/each}}
+      </div>
+    </li>
+    {{/each}}
+  </ul>
+  {{else}}
+  <p class="hq-note">{{localize "HTVHQ.NoFeatures"}}</p>
+  {{/each}}
+</section>

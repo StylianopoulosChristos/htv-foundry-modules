@@ -1,0 +1,14 @@
+<div class="htv-hq-card">
+  <header>
+    {{#if img}}<img src="{{img}}" alt="">{{/if}}
+    <div>
+      <h3>{{feature}} <span class="mod">{{modifier}}</span></h3>
+      <span class="hq">{{hq}}</span>
+    </div>
+  </header>
+  {{#if bonusLabel}}<p>{{bonusLabel}}</p>{{/if}}
+  {{#if monster}}<p><strong>{{localize "HTVHQ.Card.Monster"}}:</strong> {{monster}}</p>{{/if}}
+  {{#if dreadPower}}<p><strong>{{localize "HTVHQ.Card.DreadPower"}}:</strong> {{dreadPower}}</p>{{/if}}
+  {{#if note}}<p class="note">{{note}}</p>{{/if}}
+  {{#if outcome}}<p class="outcome">{{outcome}}</p>{{/if}}
+</div>

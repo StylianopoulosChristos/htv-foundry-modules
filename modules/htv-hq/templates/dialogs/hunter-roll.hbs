@@ -1,0 +1,19 @@
+<div class="htv-hq hunter-roll">
+  <p>{{localize "HTVHQ.Roll.For" name=name bonus=bonus}}</p>
+  {{#if choices}}
+  <div class="form-group">
+    <label>{{localize "HTVHQ.Roll.Pool"}}</label>
+    <select name="choice">{{#each choices}}<option value="{{value}}">{{label}}</option>{{/each}}</select>
+  </div>
+  {{else}}
+  <div class="form-group">
+    <label>{{localize "HTVHQ.Roll.Attribute"}}</label>
+    <select name="attribute">{{#each attributes}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select>
+  </div>
+  <div class="form-group">
+    <label>{{localize "HTVHQ.Roll.Skill"}}</label>
+    {{#if lockSkill}}<span>{{lockedSkill}}</span>
+    {{else}}<select name="skill">{{#each skills}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select>{{/if}}
+  </div>
+  {{/if}}
+</div>

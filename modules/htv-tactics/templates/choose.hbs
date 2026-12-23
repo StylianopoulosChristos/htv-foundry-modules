@@ -1,0 +1,10 @@
+<div class="htv-tactic-choose">
+  <div class="form-group">
+    <label for="htv-tactic-actor">{{localize "HTVTAC.Choose.Hunter"}}</label>
+    <select id="htv-tactic-actor" name="actor">{{#each actors}}<option value="{{uuid}}">{{name}}</option>{{/each}}</select>
+  </div>
+  <div class="form-group">
+    <label for="htv-tactic-pool">{{localize "HTVTAC.Choose.Pool"}}</label>
+    <select id="htv-tactic-pool" name="pool">{{#each pools}}<option value="{{@index}}">{{#each attributes}}{{#unless @first}} + {{/unless}}{{translateTrait this}}{{/each}}</option>{{/each}}</select>
+  </div>
+</div>

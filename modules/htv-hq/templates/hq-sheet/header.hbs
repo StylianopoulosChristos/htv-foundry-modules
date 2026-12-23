@@ -1,0 +1,21 @@
+<header class="hq-header">
+  <img class="hq-img" src="{{actor.img}}" alt="{{actor.name}}" {{#if editable}}data-action="editImage" data-edit="img"{{/if}}>
+  <div class="hq-title">
+    <input class="hq-name" name="name" type="text" value="{{actor.name}}" {{#unless editable}}disabled{{/unless}}>
+    <input class="hq-location" name="system.location" type="text" value="{{system.location}}"
+           placeholder="{{localize 'HTVHQ.Location'}}" {{#unless editable}}disabled{{/unless}}>
+  </div>
+  <div class="hq-rating" data-tooltip="{{localize 'HTVHQ.Rating'}}">
+    {{#each ratingPips}}<span class="pip{{#if this}} filled{{/if}}"></span>{{/each}}
+  </div>
+  {{#if isGM}}
+  <div class="hq-gm-controls">
+    {{#if system.lost}}
+    <button type="button" data-action="rebuild"><i class="fa-solid fa-hammer"></i> {{localize "HTVHQ.Header.Rebuild"}}</button>
+    {{else}}
+    <button type="button" data-action="markLost"><i class="fa-solid fa-fire"></i> {{localize "HTVHQ.Header.MarkLost"}}</button>
+    {{/if}}
+  </div>
+  {{/if}}
+  {{#if system.lost}}<p class="hq-lost-banner">{{localize "HTVHQ.LostBanner"}}</p>{{/if}}
+</header>

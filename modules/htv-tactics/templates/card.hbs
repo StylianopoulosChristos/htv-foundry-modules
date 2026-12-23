@@ -1,0 +1,27 @@
+<header>
+  <h3>{{tactic}}</h3>
+  <span>{{localize "HTVTAC.Card.Leader"}}: <strong>{{leader.name}}</strong></span>
+</header>
+{{#each roles}}
+  <section class="role">
+    <div class="head">
+      <span><strong>{{label}}</strong>{{#if limits}} <span class="limits">({{limits}})</span>{{/if}}</span>
+      {{#if canJoin}}<button type="button" data-tactic-action="join" data-role="{{key}}" aria-label="{{joinLabel}}">{{localize "HTVTAC.Card.Join"}}</button>{{/if}}
+    </div>
+    {{#each rolls}}
+      <div class="roll"><span>{{name}}</span><span>{{result}}</span><span class="dice">{{signed}}</span></div>
+    {{/each}}
+    {{#if missingText}}<p class="missing">{{missingText}}</p>{{/if}}
+  </section>
+{{/each}}
+<p class="total">{{localize "HTVTAC.Card.Bonus"}}: <strong>{{signedBonus}}</strong></p>
+{{#if canLead}}<button type="button" data-tactic-action="lead">{{localize "HTVTAC.Card.LeaderRolls"}}</button>{{/if}}
+{{#if leaderResult}}<p class="result">{{leader.name}}: <strong>{{leaderResult}}</strong></p>{{/if}}
+{{#if canFinish}}
+  <p class="ask">{{localize "HTVTAC.Card.DidItWork"}}</p>
+  <div class="finish">
+    {{#if leaderRoll.successes}}<button type="button" data-tactic-action="worked">{{localize "HTVTAC.Card.Worked"}}</button>{{/if}}
+    <button type="button" data-tactic-action="failed">{{localize "HTVTAC.Card.Failed"}}</button>
+  </div>
+{{/if}}
+{{#if outcomeText}}<p class="outcome">{{outcomeText}}</p>{{/if}}

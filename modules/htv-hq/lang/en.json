@@ -1,0 +1,119 @@
+{
+  "TYPES": {
+    "Actor": { "htv-hq.hq": "HQ" },
+    "Item": { "htv-hq.feature": "HQ Feature" }
+  },
+  "HTVHQ": {
+    "Sheet": { "HQ": "HQ Sheet", "Feature": "HQ Feature Sheet" },
+    "Kind": {
+      "anathema": "Anathema", "arsenal": "Arsenal", "concealed": "Concealed", "escapeHatch": "Escape Hatch",
+      "infirmary": "Infirmary", "homeSecurity": "Home Security", "custom": "Custom Feature"
+    },
+    "Status": { "installing": "Installing", "active": "Active", "damaged": "Damaged", "destroyed": "Destroyed" },
+    "Op": { "complete": "Complete", "cancel": "Cancel", "damage": "Damage", "repair": "Repair", "destroy": "Destroy" },
+    "Reason": { "cancel": "cancelled", "destroy": "destroyed", "lost": "HQ lost", "failed": "payment failed" },
+    "Progress": { "Install": "HQ: {feature} install", "Refund": "HQ refund: {feature} ({reason})" },
+    "FreeFor": "free ({name})",
+    "PaidBy": "{xp} XP {name}",
+    "Since": "since {date}",
+    "Unknown": "unknown",
+    "NoFeatures": "No Features yet.",
+    "PayerLabel": "{name} ({xp} XP)",
+    "AddFeature": {
+      "Title": "Add Feature", "Submit": "Add", "Kind": "Feature", "Name": "Name", "NameHint": "Defaults to the Feature's name",
+      "Cost": "Cost", "Free": "Free (character creation) for", "Paid": "Paid: 2 Experiences",
+      "SplitOne": "2 XP from one hunter", "SplitTwo": "1 XP each from two hunters", "Payers": "Paid by", "Options": "Options"
+    },
+    "Option": {
+      "dreadPower": "Anathema: monster type (Dread Power)", "hatchLocation": "Escape Hatch: where it is",
+      "rollBonusLabel": "Custom: bonus name", "rollBonusValue": "Custom: bonus dice",
+      "rollBonusByGM": "The Storyteller sets the number of dice."
+    },
+    "Feature": { "Kind": "Feature", "Status": "Status", "StatusHint": "For corrections. This doesn't charge or refund XP.", "PageRef": "Page", "Description": "Description" },
+    "RollButton": {
+      "arsenal": "Roll +2", "infirmary": "Medicine +2", "escapeHatch": "Escape roll", "custom": "Roll",
+      "concealed": "Search roll", "homeSecurity": "Intruder roll", "anathema": "Anathema check"
+    },
+    "Roll": {
+      "ChooseHunter": "Which hunter?", "Hunter": "Hunter", "ChooseTraits": "Dice pool", "For": "{name} rolls with {bonus} from the HQ.",
+      "Pool": "Pool", "Attribute": "Attribute", "Skill": "Skill", "Roll": "Roll", "Continue": "Continue",
+      "EnterPool": "Base dice pool", "BasePool": "Dice pool before the HQ's penalty",
+      "BasePoolHint": "The HQ's penalty is applied for you.",
+      "ChooseMonster": "Which monster?", "Monster": "Monster", "Selected": "{name} (selected)",
+      "ChooseTilt": "Repelled", "ChooseTiltHint": "The monster is repelled. Which Tilt does it suffer?"
+    },
+    "Card": {
+      "Monster": "Monster", "DreadPower": "Repels",
+      "Entered": "It gets in, but takes −3 on its next action against the hunters or the HQ.",
+      "Repelled": "Repelled: {tilt}. Resolve + Composure to break free.",
+      "RepelledNoTilt": "Repelled.",
+      "Note": {
+        "escapeHatch": "On a success, escape without environmental damage.",
+        "infirmary": "This HQ counts as a hospital for healing.",
+        "concealed": "Searching for this HQ: −2.",
+        "homeSecurity": "Breaking in: −{rating}."
+      }
+    },
+    "Tilt": { "immobilized": "Immobilized", "stunned": "Stunned" },
+    "Tab": { "overview": "Overview", "features": "Features", "notes": "Notes" },
+    "Location": "Location",
+    "Rating": "Safe Place rating",
+    "LostBanner": "LOST — Sanctity of Merits applies: contributors may reassign their dots at the end of the chapter.",
+    "Contributors": "Contributors",
+    "Hunter": "Hunter",
+    "Dots": "Dots",
+    "Creation": "Creation",
+    "Present": "Present",
+    "MarkPresent": "mark",
+    "ToggleCreation": "Bought in at character creation",
+    "Unlink": "Unlink hunter",
+    "NoContributors": "No hunters linked yet.",
+    "DropHunter": "Drag a hunter here to link them.",
+    "LinkedScenes": "Linked scenes",
+    "DropScene": "Drop a scene here: tokens on it count as being at the HQ.",
+    "MissingScene": "Missing scene",
+    "RemoveScene": "Remove scene",
+    "PresentNow": "Present now: {names} (+{bonus} Initiative)",
+    "PresentNowNoBonus": "Present now: {names}",
+    "NobodyPresent": "Nobody is at the HQ right now.",
+    "DotsWasted": "{count} dot(s) above the maximum of 5 are wasted.",
+    "OverAllocated": "There are more free Features than hunters who bought in at character creation.",
+    "Dialog": {
+      "LinkTitle": "Link hunter",
+      "AtCreation": "Did {name} buy into this Safe Place at character creation?",
+      "UsesSafePlace": "Their existing Safe Place merit (rating {dots}) will be used for this HQ.",
+      "LostTitle": "Mark HQ lost",
+      "LostConfirm": "Mark {name} as lost? Every Feature is destroyed (paid ones are refunded) and its hunters lose the HQ's Initiative bonus."
+    },
+    "Condition": { "Name": "At {hq}" },
+    "Chat": {
+      "NoSurprise": "{names} can't be surprised while at {hq}.",
+      "Lost": "{hq} is lost. {name}'s {dots} Safe Place dot(s) can be reassigned at the end of the chapter (Sanctity of Merits)."
+    },
+    "Warn": {
+      "AutomationOff": "HQ Management: automation is off because the Chronicles of Darkness system is missing {missing}. The HQ sheet still tracks everything.",
+      "RecordXpManually": "HQ automation is off: record this Experience change on the hunter's sheet by hand.",
+      "RefundSkipped": "{xp} XP for {feature} couldn't be refunded: the hunter was deleted, or the change to their sheet was refused."
+    },
+    "Header": { "MarkLost": "Mark lost", "Rebuild": "Rebuild" },
+    "Error": {
+      "NotOwner": "You don't own that hunter.",
+      "NotAHunter": "Only player characters can join an HQ.",
+      "GMOnly": "Only the GM can do that.",
+      "UnknownKind": "Unknown Feature.",
+      "KindExists": "This HQ already has that Feature.",
+      "NoFreeSlot": "That hunter has no free Feature left.",
+      "InstallInProgress": "Another Feature is still being installed.",
+      "InvalidTransition": "That Feature can't do that right now.",
+      "PaymentShares": "Each payer pays a whole number of Experiences, once.",
+      "MissingPayer": "Choose who pays each share.",
+      "Lost": "This HQ is lost. Rebuild it before adding Features.",
+      "ChargeFailed": "Something went wrong, so the Feature wasn't added. No Experiences were spent.",
+      "PaymentTotal": "A Feature costs 2 Experiences in total.",
+      "NotEnoughXp": "That hunter doesn't have enough Experiences.",
+      "NotPresent": "That hunter isn't at the HQ.",
+      "NeedsMedicine": "The Infirmary needs at least one dot of Medicine.",
+      "NoRoll": "This Feature has no roll right now."
+    }
+  }
+}

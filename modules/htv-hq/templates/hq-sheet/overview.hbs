@@ -1,0 +1,45 @@
+<section class="tab hq-overview {{tab.cssClass}}" data-group="primary" data-tab="overview">
+  <h3>{{localize "HTVHQ.Contributors"}}</h3>
+  {{#if summary.wasted}}<p class="hq-note">{{localize "HTVHQ.DotsWasted" count=summary.wasted}}</p>{{/if}}
+  {{#if summary.overAllocated}}<p class="hq-warning">{{localize "HTVHQ.OverAllocated"}}</p>{{/if}}
+  <table class="hq-contributors">
+    <thead>
+      <tr><th>{{localize "HTVHQ.Hunter"}}</th><th>{{localize "HTVHQ.Dots"}}</th><th>{{localize "HTVHQ.Creation"}}</th><th>{{localize "HTVHQ.Present"}}</th><th></th></tr>
+    </thead>
+    <tbody>
+      {{#each contributors}}
+      <tr data-actor-uuid="{{uuid}}" data-at-creation="{{atCreation}}">
+        <td class="hunter"><img src="{{img}}" alt=""> {{name}}</td>
+        <td class="dots">{{dotsText}}</td>
+        <td class="creation">
+          {{#if ../isGM}}<a data-action="toggleAtCreation" data-tooltip="{{localize 'HTVHQ.ToggleCreation'}}">{{#if atCreation}}✓{{else}}–{{/if}}</a>
+          {{else}}{{#if atCreation}}✓{{/if}}{{/if}}
+        </td>
+        <td class="present">
+          <span class="presence{{#if present}} on{{/if}}">{{#if present}}●{{else}}○{{/if}}</span>
+          {{#if ../editable}}{{#if canChange}}<a class="mark{{#if manual}} active{{/if}}" data-action="togglePresent">{{localize "HTVHQ.MarkPresent"}}</a>{{/if}}{{/if}}
+        </td>
+        <td class="controls">
+          {{#if canChange}}<a data-action="unlinkHunter" data-tooltip="{{localize 'HTVHQ.Unlink'}}"><i class="fa-solid fa-link-slash"></i></a>{{/if}}
+        </td>
+      </tr>
+      {{else}}
+      <tr><td colspan="5" class="empty">{{localize "HTVHQ.NoContributors"}}</td></tr>
+      {{/each}}
+    </tbody>
+  </table>
+  {{#if editable}}<p class="hq-drop-hint">{{localize "HTVHQ.DropHunter"}}</p>{{/if}}
+
+  <h3>{{localize "HTVHQ.LinkedScenes"}}</h3>
+  <ul class="hq-scenes">
+    {{#each scenes}}
+    <li data-scene-uuid="{{uuid}}">
+      {{#if missing}}<em class="missing">{{localize "HTVHQ.MissingScene"}}</em>{{else}}{{name}}{{/if}}
+      {{#if ../editable}}<a data-action="removeScene" data-tooltip="{{localize 'HTVHQ.RemoveScene'}}"><i class="fa-solid fa-xmark"></i></a>{{/if}}
+    </li>
+    {{/each}}
+  </ul>
+  {{#if editable}}<p class="hq-drop-hint">{{localize "HTVHQ.DropScene"}}</p>{{/if}}
+
+  <p class="hq-present-now">{{presentNow}}</p>
+</section>

@@ -1,0 +1,42 @@
+{
+  "id": "htv-tactics",
+  "title": "Hunter: The Vigil — Team Tactics",
+  "description": "Roll Hunter: The Vigil 2e Tactics as a team: each player rolls a role, and the results feed the leader's roll. For the Chronicles of Darkness 2e system.",
+  "version": "0.2.0",
+  "authors": [
+    {
+      "name": "Stylianopoulos Christos"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.369"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "mta",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.19.0"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/htv-tactics.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "url": "https://github.com/StylianopoulosChristos/htv-foundry-modules",
+  "manifest": "https://github.com/StylianopoulosChristos/htv-foundry-modules/releases/latest/download/htv-tactics.json",
+  "download": "https://github.com/StylianopoulosChristos/htv-foundry-modules/releases/download/v0.2.0/htv-tactics.zip"
+}
